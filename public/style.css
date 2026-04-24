@@ -1,0 +1,21 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+    background: rgb(204, 165, 87);
+}
+
+nav a{
+    margin-right: 15px;
+    text-decoration: none;
+    color: blue;
+}
+
+h1 h2{
+    color:rgb(59, 48, 48) ;
+}
+
+form input ,textarea {
+margin: 15px;
+padding: 8px;
+width: 250px;
+}
